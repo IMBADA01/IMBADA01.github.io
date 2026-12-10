@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://imbada01.github.io/sitemap.xml
+Sitemap: https://imbada01.github.io/F5/sitemap.xml
